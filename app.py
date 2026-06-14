@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 import os  # ファイルがあるかどうかをチェックする新しい道具
 
-st.title("社内自己紹介サイト（試作品）")
+st.title("✨ 豊田自動織機・社内自己紹介サイト（デモ版） ✨")
 
 name = st.text_input("名前を入力してください")
 department = st.text_input("部署を入力してください")
